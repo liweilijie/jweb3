@@ -1,5 +1,5 @@
 creation_rules:
-  - path_regex: .*
+  - path_regex: ".*"
     age:
       - "age1pn086qcsms6y79uvxpnlx8gaypkdeapengafw7zhqm0lz8hxlexshxkjha"
 

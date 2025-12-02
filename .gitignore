@@ -1,0 +1,6 @@
+# Never commit private keys
+~/.age-key.txt
+*.age
+
+# Optional: ignore decrypted versions
+*.dec.*
